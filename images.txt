@@ -17,4 +17,5 @@
 # homeassistant/home-assistant
 # moefurina/ncm-api:latest
 # toke/mosquitto:latest
-eclipse-mosquitto:2.0-openssl
+# eclipse-mosquitto:2.0-openssl
+nousresearch/hermes-agent:latest

@@ -18,5 +18,5 @@
 # moefurina/ncm-api:latest
 # toke/mosquitto:latest
 # eclipse-mosquitto:2.0-openssl
-python:3.11-slim
+# python:3.11-slim
 nousresearch/hermes-agent:latest

@@ -11,12 +11,12 @@
 # weejewel/wg-easy:latest
 # moelin/1panel:latest
 # iyuucn/iyuuplus:latest
-# jxxghp/moviepilot-v2:latest
+jxxghp/moviepilot-v2:latest
 # mzz2017/v2raya:latest
 # mzz2017/v2raya:v2.2.6.3
 # homeassistant/home-assistant
 # moefurina/ncm-api:latest
 # toke/mosquitto:latest
 # eclipse-mosquitto:2.0-openssl
-python:3.11-slim
+# python:3.11-slim
 # nousresearch/hermes-agent:latest

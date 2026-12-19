@@ -20,4 +20,6 @@
 # eclipse-mosquitto:2.0-openssl
 # python:3.11-slim
 # nousresearch/hermes-agent:latest
+jxxghp/moviepilot-v3:latest
+
 
